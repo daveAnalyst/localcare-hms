@@ -1,0 +1,23 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local secrets, runtime keys, databases & facility uploads (NEVER commit)
+.env
+.env.*
+!.env.example
+secret.key
+*.db
+*.db-wal
+*.db-shm
+demo_passwords.txt
+backups/
+uploads/
+*.hmsbak
+*.log
+.DS_Store

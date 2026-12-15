@@ -1,0 +1,5 @@
+{
+  "modules": ["clinical", "lab", "imaging", "pharmacy", "billing", "sha", "store", "inpatient", "maternity", "theatre"],
+  "planned_modules": [],
+  "billing_mode": "internal"
+}
